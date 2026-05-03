@@ -1,0 +1,10 @@
+[
+  {"title":"Commercial C++/Qt5 software","description":"Built a calibration application as a sole developer."},
+  {"title":"50,000+ LOC desktop application","description":"Developed and maintained a large native codebase."},
+  {"title":"COM and LPT hardware integration","description":"Connected desktop software with external industrial hardware."},
+  {"title":"Factory automation tools","description":"Created production helpers with Python and Lisp."},
+  {"title":"C++/SFML game projects","description":"Built independent GameDev experiments."},
+  {"title":"Arch Linux daily usage","description":"Uses Linux as a practical daily development environment."},
+  {"title":"VPS and self-hosted services","description":"Administers remote servers and production services."},
+  {"title":"Cross-discipline engineering","description":"Works across frontend, backend, desktop, systems and administration."}
+]

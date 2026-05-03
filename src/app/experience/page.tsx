@@ -1,0 +1,2 @@
+import { getExperienceItems } from '@/lib/data';
+export default function ExperiencePage(){return <section><h1 className="mb-6 text-3xl font-bold">Experience Timeline</h1><div className="space-y-3">{getExperienceItems().map((item)=><div key={item.title} className="rounded-lg border p-4"><p className="text-xs text-slate-500">{item.year}</p><h3 className="font-semibold">{item.title}</h3><p>{item.description}</p></div>)}</div></section>}
