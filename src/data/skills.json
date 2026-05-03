@@ -1,0 +1,10 @@
+[
+  {"slug":"languages","title":"Languages","items":["C++","Go","Python","JavaScript","TypeScript","C#","Basic PHP experience","Basic Lisp experience"]},
+  {"slug":"frontend","title":"Frontend","items":["React","Next.js","Tailwind CSS","HTML","CSS","QSS"]},
+  {"slug":"backend","title":"Backend","items":["Go","Python","Node.js","REST API","JSON APIs","PostgreSQL","API design","Validation","Error handling"]},
+  {"slug":"desktop","title":"Desktop","items":["Qt5","SFML","WPF","Avalonia","Native desktop applications","Event-driven applications"]},
+  {"slug":"cpp-systems","title":"C++ / Systems","items":["C++17","Partial C++20","STL","RAII","Pointers","Memory management","OOP","Multithreading","CMake","Custom data structures","Algorithmic thinking","Understanding of STL internals"]},
+  {"slug":"devops-admin","title":"DevOps / Admin","items":["Linux","Arch Linux","Debian-based servers","Docker","Docker Compose","Nginx","Caddy","Reverse proxy","HTTPS / TLS","SSH","Bash","tmux","systemctl basics","VPS deployment","Self-hosting","n8n self-hosting","Service troubleshooting","DNS basics","Environment variables"]},
+  {"slug":"security","title":"Security","items":["SSH certificates / SSH keys","Firewall configuration","HTTPS","Reverse proxy security","Code review","Basic server hardening","Secure deployment basics"]},
+  {"slug":"other","title":"Other","items":["Git","GitHub","CI/CD basics","Algorithms","Networking","OSI model","Protocols","Computer architecture curiosity"]}
+]

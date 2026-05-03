@@ -1,0 +1,27 @@
+import achievements from '@/data/achievements.json';
+import blog from '@/data/blog.json';
+import contacts from '@/data/contacts.json';
+import experience from '@/data/experience.json';
+import projects from '@/data/projects.json';
+import site from '@/data/site.json';
+import skills from '@/data/skills.json';
+import type { Achievement } from '@/types/achievement';
+import type { BlogPost } from '@/types/blog';
+import type { Contacts } from '@/types/contact';
+import type { ExperienceItem } from '@/types/experience';
+import type { Project } from '@/types/project';
+import type { SiteInfo } from '@/types/site';
+import type { SkillCategory } from '@/types/skill';
+
+export const getSiteInfo = (): SiteInfo => site as SiteInfo;
+export const getAllProjects = (): Project[] => projects as Project[];
+export const getFeaturedProjects = (): Project[] => getAllProjects().filter((p) => p.featured);
+export const getHighlightedProjects = (): Project[] => getAllProjects().filter((p) => p.highlighted);
+export const getProjectBySlug = (slug: string): Project | undefined => getAllProjects().find((p) => p.slug === slug);
+export const getAllSkills = (): SkillCategory[] => skills as SkillCategory[];
+export const getSkillsByCategory = (): SkillCategory[] => getAllSkills();
+export const getExperienceItems = (): ExperienceItem[] => experience as ExperienceItem[];
+export const getAchievements = (): Achievement[] => achievements as Achievement[];
+export const getPublishedBlogPosts = (): BlogPost[] => (blog as BlogPost[]).filter((p) => p.status === 'published');
+export const getBlogPostBySlug = (slug: string): BlogPost | undefined => (blog as BlogPost[]).find((p) => p.slug === slug);
+export const getContacts = (): Contacts => contacts as Contacts;

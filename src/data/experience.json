@@ -1,0 +1,14 @@
+[
+  {"year":"Start","title":"Early interest in computers and programming","description":"Explored how systems work and built first scripts and small utilities."},
+  {"year":"Step 1","title":"First C++ projects","description":"Learned fundamentals and built practical console and algorithmic exercises."},
+  {"year":"Step 2","title":"Game development with SFML","description":"Built a platformer and learned game loop, rendering and collisions."},
+  {"year":"Step 3","title":"Desktop development with Qt","description":"Moved to richer native desktop interfaces and event-driven patterns."},
+  {"year":"Step 4","title":"Commercial C++/Qt application","description":"Delivered a large-scale production calibration application."},
+  {"year":"Step 5","title":"Factory software and production automation tools","description":"Built Python and Lisp-based workflow tools for industrial tasks."},
+  {"year":"Step 6","title":"Linux / Arch / server administration","description":"Daily Linux usage with practical server administration experience."},
+  {"year":"Step 7","title":"Docker, VPS, Nginx, Caddy","description":"Deployed and maintained services with modern web server stacks."},
+  {"year":"Step 8","title":"Backend and fullstack development","description":"Built APIs and fullstack applications with focus on maintainability."},
+  {"year":"Step 9","title":"PostgreSQL, Go, Python, Node.js","description":"Expanded backend tooling and data design skills."},
+  {"year":"Step 10","title":"Security and server hardening basics","description":"Applied secure deployment and hardening baseline practices."},
+  {"year":"Now","title":"Current focus on engineering, architecture, backend, systems and fullstack","description":"Combining systems mindset with practical software delivery."}
+]

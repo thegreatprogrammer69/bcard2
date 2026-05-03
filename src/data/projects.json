@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "pressure-gauge-calibration-software",
+    "title": "Pressure Gauge Calibration Software",
+    "shortDescription": "Commercial C++/Qt5 desktop system for pressure gauge calibration with hardware integration.",
+    "longDescription": "A real commercial native desktop application for calibrating pressure gauges with 8 chambers and robust hardware communication.",
+    "type": "Commercial project",
+    "status": "Production",
+    "featured": true,
+    "highlighted": true,
+    "hasCaseStudy": true,
+    "techStack": ["C++17", "Qt5", "Onion Architecture", "Multithreading", "COM", "LPT"],
+    "metrics": ["50,000+ LOC", "1.5 years", "Sole developer", "8 chambers"],
+    "relatedSkills": ["C++17", "Qt5", "Multithreading", "Architecture", "Hardware integrations"],
+    "gallery": ["/uploads/projects/calibration-1.png", "/uploads/projects/calibration-2.png"],
+    "caseStudy": [
+      {"title": "Overview", "content": ["Production-grade calibration software built as an autonomous native desktop application."]},
+      {"title": "Context", "content": ["Developed for industrial calibration workflows where reliability and repeatability are mandatory."]},
+      {"title": "Problem", "content": ["Operators needed accurate and controlled pressure calibration with traceable steps and stable integrations."]},
+      {"title": "Goals", "content": ["Deliver maintainable architecture, deterministic calibration flows and robust hardware communication."]},
+      {"title": "Tech stack", "content": ["C++17, Qt5, Onion Architecture, multithreading, COM and LPT communications."]},
+      {"title": "Architecture", "content": ["Separated UI, domain logic and infrastructure layers for long-term maintainability."]},
+      {"title": "Key features", "content": ["8 chamber workflow orchestration, calibration scenarios, fault handling and guided operator flow."]},
+      {"title": "Hardware / integrations", "content": ["Stepper motor control through LPT and electronic pressure sensor communication over COM."]},
+      {"title": "Challenges", "content": ["Timing-sensitive hardware operations, communication retries and operator safety constraints."]},
+      {"title": "Solutions", "content": ["Thread-safe orchestration, state-driven workflows, isolation of hardware adapters and strict validation."]},
+      {"title": "Results", "content": ["Stable production operation and reduced calibration friction for real industrial tasks."]},
+      {"title": "What I learned", "content": ["Designing maintainable native systems with hardware boundaries and practical failure handling."]},
+      {"title": "Screenshots / gallery", "content": ["Representative screens and process views are listed in the gallery block."]},
+      {"title": "Related skills", "content": ["C++, Qt, architecture, multithreading, integration design, production support."]}
+    ]
+  },
+  {"slug":"belochka-platformer","title":"Belочка Platformer","shortDescription":"Teenage-era C++17/SFML platformer project.","longDescription":"An old independent project with game loop, rendering, input and collisions.","type":"Pet project / GameDev","status":"Archived","featured":true,"highlighted":false,"hasCaseStudy":false,"techStack":["C++17","SFML","Lightweight OOP"],"metrics":["~2,000 LOC","Independently developed"],"relatedSkills":["C++","Game loop","Collision handling"],"gallery":[]},
+  {"slug":"label-nameplate-image-generator","title":"Label and Nameplate Image Generator","shortDescription":"Production automation tool for generating pressure gauge labels.","longDescription":"Generates label and nameplate images with export to PDF, BMP and JPG for practical factory workflows.","type":"Production Tool","status":"Production","featured":true,"highlighted":false,"hasCaseStudy":false,"techStack":["Python","PDF export","BMP export","JPG export","Automation"],"metrics":["Workflow automation","Practical factory usage"],"relatedSkills":["Python","Automation"],"gallery":[]},
+  {"slug":"qr-code-extension-dial-generation","title":"QR Code Extension for Dial Generation Software","shortDescription":"Lisp extension for production dial generation workflow.","longDescription":"Adds QR generation with protective logic to an existing Lisp-based production system.","type":"Production Extension","status":"Production","featured":false,"highlighted":false,"hasCaseStudy":false,"techStack":["Lisp","QR codes","Automation"],"metrics":["Existing system extension"],"relatedSkills":["Lisp","Legacy extension work"],"gallery":[]},
+  {"slug":"pressure-sensor-configurator","title":"Pressure Sensor Configurator","shortDescription":"Utility to simplify pressure sensor configuration and support workflows.","longDescription":"Practical industrial domain tool used to improve support and configuration speed.","type":"Production Tool","status":"Production","featured":true,"highlighted":false,"hasCaseStudy":false,"techStack":["Desktop tooling","Configuration workflows"],"metrics":["Support acceleration"],"relatedSkills":["Tooling","Industrial workflows"],"gallery":[]}
+]
