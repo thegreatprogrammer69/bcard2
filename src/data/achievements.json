@@ -1,0 +1,10 @@
+[
+  {"title":"Built a commercial C++/Qt5 calibration application as a sole developer","description":"Delivered an industrial desktop system end to end."},
+  {"title":"Developed a 50,000+ LOC native desktop application","description":"Maintained architecture and feature growth over 1.5 years."},
+  {"title":"Integrated desktop software with external hardware via COM and LPT","description":"Implemented communication boundaries and operational safety logic."},
+  {"title":"Created factory automation tools with Python and Lisp","description":"Built workflow utilities used for practical production tasks."},
+  {"title":"Built old game projects in C++/SFML","description":"Learned rendering and interactive logic through independent development."},
+  {"title":"Uses Arch Linux as a daily system","description":"System-level familiarity for development and operations."},
+  {"title":"Administers VPS servers and self-hosted services","description":"Maintains deployments and troubleshooting workflows."},
+  {"title":"Works across frontend, backend, desktop, systems and server administration","description":"Practical full-cycle engineering coverage."}
+]

@@ -1,0 +1,5 @@
+[
+  {"slug":"cpp-boundaries-in-desktop-architecture","title":"C++ Boundaries in Desktop Architecture","description":"How layering keeps large native applications maintainable.","status":"published","publishedAt":"2025-10-14","tags":["C++","Architecture","Qt"],"content":"## Why boundaries matter\nWhen a project grows, explicit boundaries reduce risk and simplify onboarding."},
+  {"slug":"linux-routine-for-engineering-workstations","title":"Linux Routine for Engineering Workstations","description":"Practical Arch/Linux habits for reliability and speed.","status":"published","publishedAt":"2025-08-21","tags":["Linux","Arch"],"content":"## Daily routine\nKeep services minimal, scripts explicit and backups tested."},
+  {"slug":"notes-on-go-api-validation","title":"Notes on Go API validation","description":"Input validation and predictable error contracts.","status":"draft","publishedAt":"2026-01-10","tags":["Go","Backend"],"content":"Draft"}
+]

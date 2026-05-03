@@ -1,0 +1,2 @@
+import { getSkillsByCategory } from '@/src/lib/data';
+export default function TechStackPage(){const groups=getSkillsByCategory();return <div><h1 className="text-3xl font-bold">Tech Stack</h1><p className="mt-3">Structured overview of technical breadth.</p><div className="mt-6 grid gap-4 md:grid-cols-2">{groups.map((g)=><div key={g.slug} className="rounded-lg border p-4"><h2>{g.title}</h2><p className="text-sm">{g.items.slice(0,5).join(', ')}</p></div>)}</div></div>}
