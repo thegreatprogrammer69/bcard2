@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "pressure-gauge-calibration-software",
+    "title": "Pressure Gauge Calibration Software",
+    "type": "Commercial project",
+    "description": "Industrial native desktop software for pressure gauge calibration and chamber control.",
+    "longDescription": "A real commercial C++/Qt5 system developed as a sole engineer over 1.5 years, integrating chamber control and pressure sensor communication.",
+    "techStack": ["C++17", "Qt5", "Onion Architecture", "Multithreading", "COM", "LPT"],
+    "status": "Production",
+    "metrics": ["50,000+ LOC", "1.5 years", "8 chambers", "Sole developer"],
+    "featured": true,
+    "highlighted": true,
+    "hasCaseStudy": true,
+    "gallery": ["/uploads/projects/calibration-1.png", "/uploads/projects/calibration-2.png"],
+    "caseStudySections": [
+      {"title":"Overview","content":"Native calibration software for industrial pressure gauges with hardware control and structured architecture."},
+      {"title":"Context","content":"Designed for real production workflows where reliability and predictability are critical."},
+      {"title":"Problem","content":"Legacy workflow lacked unified chamber orchestration and dependable data handling."},
+      {"title":"Goals","content":"Create autonomous desktop software with clear boundaries and robust hardware handling."},
+      {"title":"Tech stack","content":"C++17, Qt5, Onion Architecture, COM/LPT integrations, multithreaded workers."},
+      {"title":"Architecture","content":"Separated UI, domain logic, and infrastructure to keep business rules independent."},
+      {"title":"Key features","content":"Chamber scheduling, calibration flows, monitoring dashboards, and failure-safe routines."},
+      {"title":"Hardware / integrations","content":"Stepper motor control through LPT and electronic pressure sensor communication over COM."},
+      {"title":"Challenges","content":"Mixed hardware protocols, timing guarantees, and UI responsiveness under load."},
+      {"title":"Solutions","content":"Queue-based command processing, strict module boundaries, and dedicated worker threads."},
+      {"title":"Results","content":"Stable production operation with maintainable code evolution over long-term use."},
+      {"title":"What I learned","content":"System boundaries, operational reliability, and practical architecture decisions."},
+      {"title":"Screenshots / gallery","content":"Representative UI screens and workflow snapshots are listed in the gallery section."},
+      {"title":"Related skills","content":"C++ systems design, Qt desktop engineering, multithreading, hardware communication."}
+    ],
+    "relatedSkills": ["C++17", "Qt5", "Onion Architecture", "COM", "LPT", "Multithreading"]
+  },
+  {"slug":"belochka-platformer","title":"Belочка Platformer","type":"Pet project / GameDev","description":"Old teenage C++/SFML platformer with custom game loop and collisions.","longDescription":"An independent early project around rendering, input, and collision handling.","techStack":["C++17","SFML","OOP"],"status":"Completed","metrics":["~2,000 LOC","Independently developed"],"featured":true,"highlighted":false,"hasCaseStudy":false,"gallery":[]},
+  {"slug":"label-nameplate-image-generator","title":"Label and Nameplate Image Generator","type":"Production Tool","description":"Generates industrial label images with PDF, BMP and JPG export.","longDescription":"Automation helper for factory workflows and repeatable image outputs.","techStack":["Python","PDF","BMP","JPG","Automation"],"status":"In use","metrics":["Production workflow"],"featured":true,"highlighted":false,"hasCaseStudy":false,"gallery":[]},
+  {"slug":"qr-code-extension-dial-generation","title":"QR Code Extension for Dial Generation Software","type":"Production Extension","description":"Lisp extension adding protected QR generation to dial software.","longDescription":"A careful extension of existing production software in an uncommon language.","techStack":["Lisp","QR codes","Automation"],"status":"In use","metrics":["Production extension"],"featured":false,"highlighted":false,"hasCaseStudy":false,"gallery":[]},
+  {"slug":"pressure-sensor-configurator","title":"Pressure Sensor Configurator","type":"Production Tool","description":"Tool to simplify pressure sensor configuration and support workflows.","longDescription":"Built for practical industrial workflows and support efficiency.","techStack":["Desktop tooling","Configuration workflows"],"status":"In use","metrics":["Support workflow optimization"],"featured":true,"highlighted":false,"hasCaseStudy":false,"gallery":[]}
+]

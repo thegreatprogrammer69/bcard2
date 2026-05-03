@@ -1,0 +1,5 @@
+[
+  {"slug":"qt-architecture-notes","title":"Practical Qt Architecture Notes","excerpt":"How I keep C++/Qt desktop projects maintainable over time.","tags":["C++","Qt","Architecture"],"date":"2026-03-16","status":"published","content":"## Practical layers\nI split UI, domain and infrastructure.\n\n## Why it works\nThis keeps hardware and business logic testable."},
+  {"slug":"linux-server-checklist","title":"Linux VPS Checklist for Small Services","excerpt":"A compact deployment workflow for secure, stable Linux services.","tags":["Linux","Docker","Security"],"date":"2026-02-07","status":"published","content":"## Baseline\nSSH keys, firewall, updates, logs.\n\n## Runtime\nUse Docker Compose and reverse proxy with TLS."},
+  {"slug":"go-api-validation-draft","title":"Go API Validation Patterns","excerpt":"Draft notes about API contracts and error handling.","tags":["Go","Backend"],"date":"2026-04-01","status":"draft","content":"Draft content"}
+]

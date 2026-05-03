@@ -1,0 +1,10 @@
+[
+  {"category":"Languages","items":["C++","Go","Python","JavaScript","TypeScript","C#","Basic PHP experience","Basic Lisp experience"]},
+  {"category":"Frontend","items":["React","Next.js","Tailwind CSS","HTML","CSS","QSS"]},
+  {"category":"Backend","items":["Go","Python","Node.js","REST API","JSON APIs","PostgreSQL","API design","validation","error handling"]},
+  {"category":"Desktop","items":["Qt5","SFML","WPF","Avalonia","Native desktop applications","Event-driven applications"]},
+  {"category":"C++ / Systems","items":["C++17","Partial C++20","STL","RAII","Pointers","Memory management","OOP","Multithreading","CMake","Custom data structures","Algorithmic thinking","Understanding of STL internals"]},
+  {"category":"DevOps / Admin","items":["Linux","Arch Linux","Debian-based servers","Docker","Docker Compose","Nginx","Caddy","Reverse proxy","HTTPS / TLS","SSH","Bash","tmux","systemctl basics","VPS deployment","Self-hosting","n8n self-hosting","Service troubleshooting","DNS basics","Environment variables"]},
+  {"category":"Security","items":["SSH certificates / SSH keys","Firewall configuration","HTTPS","Reverse proxy security","Code review","Basic server hardening","Secure deployment basics"]},
+  {"category":"Other","items":["Git","GitHub","CI/CD basics","Algorithms","Networking","OSI model","Protocols","Computer architecture curiosity"]}
+]

@@ -1,0 +1,14 @@
+[
+  {"year":"Early years","title":"Early interest in computers and programming","description":"Started exploring systems and software fundamentals."},
+  {"year":"Step 1","title":"First C++ projects","description":"Built small utilities and learned language internals."},
+  {"year":"Step 2","title":"Game development with SFML","description":"Created game loop, rendering, and collision logic."},
+  {"year":"Step 3","title":"Desktop development with Qt","description":"Moved to robust native desktop engineering."},
+  {"year":"Step 4","title":"Commercial C++/Qt application","description":"Delivered production calibration software as sole developer."},
+  {"year":"Step 5","title":"Factory software and production automation tools","description":"Built domain-focused tools in Python and Lisp."},
+  {"year":"Step 6","title":"Linux / Arch / server administration","description":"Daily Linux user with practical admin workflows."},
+  {"year":"Step 7","title":"Docker, VPS, Nginx, Caddy","description":"Deployment and self-hosted infrastructure practice."},
+  {"year":"Step 8","title":"Backend and fullstack development","description":"Designed and shipped APIs and web products."},
+  {"year":"Step 9","title":"PostgreSQL, Go, Python, Node.js","description":"Expanded backend ecosystem coverage."},
+  {"year":"Step 10","title":"Security and server hardening basics","description":"Applied safer defaults for production systems."},
+  {"year":"Now","title":"Current focus on engineering, architecture, backend, systems and fullstack","description":"Building maintainable products across the stack."}
+]

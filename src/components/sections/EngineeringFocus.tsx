@@ -1,0 +1,2 @@
+const items = ['Native desktop software','Backend systems','Linux & self-hosting','Hardware integrations','Factory automation tools','Fullstack development','Secure deployment basics','Architecture and maintainability'];
+export function EngineeringFocus() { return <section className="mt-14"><h2 className="mb-5 text-2xl font-semibold">Engineering Focus</h2><div className="grid gap-3 md:grid-cols-4">{items.map((item)=><div key={item} className="rounded-lg border p-4 text-sm">{item}</div>)}</div></section>; }
