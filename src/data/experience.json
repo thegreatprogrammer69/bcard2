@@ -1,0 +1,12 @@
+[
+  {"id":"1","title":"Early interest in computers and programming","description":"Started exploring software and systems fundamentals."},
+  {"id":"2","title":"First C++ projects","description":"Built small utilities and practiced core language concepts."},
+  {"id":"3","title":"Game development with SFML","description":"Worked with loops, rendering, input and collisions."},
+  {"id":"4","title":"Desktop development with Qt","description":"Moved into structured GUI applications."},
+  {"id":"5","title":"Commercial C++/Qt application","description":"Delivered production software as a sole developer."},
+  {"id":"6","title":"Factory software and automation tools","description":"Built practical utilities for industrial workflows."},
+  {"id":"7","title":"Linux / Arch / server administration","description":"Daily Linux use and infrastructure operations."},
+  {"id":"8","title":"Docker, VPS, Nginx, Caddy","description":"Containerized deployments and reverse proxy setup."},
+  {"id":"9","title":"Backend and fullstack development","description":"Built APIs and web applications end-to-end."},
+  {"id":"10","title":"Security and hardening basics","description":"Applied practical secure deployment practices."}
+]

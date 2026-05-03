@@ -1,0 +1,11 @@
+{
+  "name": "Vladislav",
+  "age": 21,
+  "location": "Astana, Kazakhstan",
+  "headline": "Developer, administrator and lifelong computer enthusiast",
+  "subheadline": "I build software across desktop, backend, systems and web.",
+  "description": "I am a software developer and system-oriented engineer focused on C++, Go, Linux, backend systems, desktop applications and practical engineering.",
+  "defaultTheme": "light",
+  "email": "your-email@example.com",
+  "telegram": "https://t.me/your_username"
+}

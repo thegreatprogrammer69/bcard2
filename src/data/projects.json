@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "pressure-gauge-calibration-software",
+    "title": "Pressure Gauge Calibration Software",
+    "summary": "Commercial C++/Qt desktop system for calibration workflows with hardware integrations.",
+    "type": "Commercial Project",
+    "status": "In production",
+    "featured": true,
+    "highlighted": true,
+    "stack": ["C++17", "Qt5", "Onion Architecture", "Multithreading", "COM Port", "LPT Port"],
+    "metrics": [
+      { "label": "Codebase", "value": "50,000+ LOC" },
+      { "label": "Development", "value": "1.5 years" },
+      { "label": "Role", "value": "Sole developer" }
+    ],
+    "links": { "caseStudy": "/projects/pressure-gauge-calibration-software" },
+    "caseStudy": [
+      { "title": "Overview", "content": ["A native desktop application for pressure gauge calibration used in a commercial environment."] },
+      { "title": "Context", "content": ["The workflow needed reliable calibration with direct hardware control across 8 chambers."] },
+      { "title": "Problem", "content": ["Legacy tooling lacked maintainable structure and robust operational safety checks."] },
+      { "title": "Goals", "content": ["Build autonomous software with stable hardware communication and clear architecture boundaries."] },
+      { "title": "Tech stack", "content": ["C++17, Qt5, multithreading, COM/LPT integrations, no database."] },
+      { "title": "Architecture", "content": ["Onion architecture separated UI, domain logic and infrastructure layers for long-term maintainability."] },
+      { "title": "Key features", "content": ["Calibration scenarios, sensor reading loops, motor orchestration and operator-focused UX."] },
+      { "title": "Hardware / integrations", "content": ["Stepper motor control via LPT and pressure sensor communication through COM port."] },
+      { "title": "Challenges", "content": ["Thread coordination, hardware timing, error recovery and deterministic workflows."] },
+      { "title": "Solutions", "content": ["Isolated adapters, explicit domain models, retry policies and defensive validation."] },
+      { "title": "Results", "content": ["A stable commercial tool with practical throughput and predictable operations."] },
+      { "title": "What I learned", "content": ["How architecture decisions reduce operational risks in production desktop software."] },
+      { "title": "Screenshots / gallery", "content": ["Private source and screenshots due to commercial constraints."] },
+      { "title": "Related skills", "content": ["C++17, Qt5, multithreading, hardware integration, systems thinking."] }
+    ]
+  },
+  {
+    "slug": "belochka-platformer",
+    "title": "Belочка Platformer",
+    "summary": "An old C++/SFML game project focused on loop, collisions and rendering basics.",
+    "type": "Pet Project",
+    "status": "Archived",
+    "featured": true,
+    "highlighted": false,
+    "stack": ["C++17", "SFML", "Lightweight OOP"],
+    "metrics": [{ "label": "Codebase", "value": "~2,000 LOC" }],
+    "links": {}
+  },
+  {
+    "slug": "label-nameplate-image-generator",
+    "title": "Label and Nameplate Image Generator",
+    "summary": "Automation tool for generating labels with PDF, BMP and JPG export.",
+    "type": "Production Tool",
+    "status": "In use",
+    "featured": true,
+    "highlighted": false,
+    "stack": ["Python", "PDF", "BMP", "JPG", "Automation"],
+    "metrics": [{ "label": "Domain", "value": "Factory workflow" }],
+    "links": {}
+  },
+  {
+    "slug": "qr-code-extension",
+    "title": "QR Code Extension for Dial Generation Software",
+    "summary": "Lisp extension that adds QR generation and protective logic in production workflow.",
+    "type": "Production Extension",
+    "status": "In use",
+    "featured": false,
+    "highlighted": false,
+    "stack": ["Lisp", "QR Codes", "Automation"],
+    "metrics": [{ "label": "Focus", "value": "Workflow extension" }],
+    "links": {}
+  },
+  {
+    "slug": "pressure-sensor-configurator",
+    "title": "Pressure Sensor Configurator",
+    "summary": "Utility for simplifying pressure sensor configuration and support operations.",
+    "type": "Production Tool",
+    "status": "In use",
+    "featured": true,
+    "highlighted": false,
+    "stack": ["Desktop Tooling", "Industrial Domain"],
+    "metrics": [{ "label": "Focus", "value": "Support efficiency" }],
+    "links": {}
+  }
+]

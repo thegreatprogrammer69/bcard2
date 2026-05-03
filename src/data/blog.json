@@ -1,0 +1,5 @@
+[
+  {"slug":"cpp-architecture-notes","title":"C++ Architecture Notes from Production Desktop Work","description":"How boundaries improved reliability.","publishedAt":"2026-01-22","tags":["C++","Architecture","Qt"],"status":"published","content":"## Context\nIn production desktop systems, boundaries matter.\n\n## Practical note\nUse explicit layers and keep adapters isolated."},
+  {"slug":"linux-daily-stack","title":"My Linux Daily Stack for Engineering Work","description":"Tools and habits for practical operations.","publishedAt":"2026-02-15","tags":["Linux","DevOps"],"status":"published","content":"## Core setup\nArch for daily work, Debian for servers.\n\n## Why\nClear tooling and predictable maintenance."},
+  {"slug":"draft-go-concurrency","title":"Go Concurrency Learning Notes","description":"Draft post.","publishedAt":"2026-03-01","tags":["Go"],"status":"draft","content":"Draft"}
+]
