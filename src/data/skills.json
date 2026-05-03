@@ -1,0 +1,10 @@
+[
+  {"id":"languages","title":"Languages","skills":["C++","Go","Python","JavaScript","TypeScript","C#","Basic PHP","Basic Lisp"]},
+  {"id":"frontend","title":"Frontend","skills":["React","Next.js","Tailwind CSS","HTML","CSS","QSS"]},
+  {"id":"backend","title":"Backend","skills":["Go","Python","Node.js","REST API","JSON APIs","PostgreSQL","API design","Validation","Error handling"]},
+  {"id":"desktop","title":"Desktop","skills":["Qt5","SFML","WPF","Avalonia","Native desktop apps","Event-driven apps"]},
+  {"id":"cpp-systems","title":"C++ / Systems","skills":["C++17","Partial C++20","STL","RAII","Pointers","Memory management","OOP","Multithreading","CMake"]},
+  {"id":"devops","title":"DevOps / Admin","skills":["Linux","Arch Linux","Docker","Docker Compose","Nginx","Caddy","SSH","Bash","tmux","VPS deployment"]},
+  {"id":"security","title":"Security","skills":["SSH keys","Firewall configuration","HTTPS","Reverse proxy security","Basic hardening"]},
+  {"id":"other","title":"Other","skills":["Git","GitHub","CI/CD basics","Algorithms","Networking","OSI model"]}
+]
